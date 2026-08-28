@@ -55,7 +55,8 @@ import Referencer from './referencer';
 import Reference from './reference';
 import Variable from './variable';
 import Scope from './scope';
-import { version } from '../package.json';
+
+const version = "4.0.0";
 
 function defaultOptions() {
     return {
